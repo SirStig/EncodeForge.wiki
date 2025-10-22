@@ -1,7 +1,7 @@
 # Welcome to EncodeForge
 
 <div align="center">
-  <img src="[[../EncodeForge/src/main/resources/icons/app-icon.png](https://github.com/SirStig/EncodeForge/raw/v0.3.1/EncodeForge/src/main/resources/icons/app-icon.png)](https://github.com/SirStig/EncodeForge/raw/v0.3.1/EncodeForge/src/main/resources/icons/app-icon.png)" alt="EncodeForge Logo" width="128" height="128">
+  <img src="https://github.com/SirStig/EncodeForge/raw/v0.3.1/EncodeForge/src/main/resources/icons/app-icon.png" alt="EncodeForge Logo" width="128" height="128">
   
   **Version 0.3.1**
   
