@@ -1,0 +1,13 @@
+[[Home]]
+[[Getting Started]]
+[[Encoder Mode]]
+[[Subtitle Mode]]
+[[Metadata Mode]]
+[[CLI Interface]]
+[[Web UI]]
+[[Settings & Configuration]]
+[[Roadmap]]
+[[Support]]
+[[Developer Guide]]
+[[Building from Source]]
+
