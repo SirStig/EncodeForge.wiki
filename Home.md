@@ -12,16 +12,16 @@
 
 ## What is EncodeForge?
 
-EncodeForge is a comprehensive, cross-platform media processing application that combines video encoding, AI-powered subtitle generation, and intelligent file renaming into a single, easy-to-use desktop application. Built with JavaFX and Python, it provides modern, powerful tools for all your media processing needs.
+EncodeForge is a comprehensive, cross-platform media processing application that combines video encoding, AI-powered subtitle generation, and intelligent file renaming into a single, easy-to-use desktop application. Built with JavaFX and Python, it provides modern, powerful tools for batch video encoding, automated subtitle generation, and smart media file organization.
 
 ### Why EncodeForge?
 
-- **All-in-One Solution** - No need to juggle multiple tools
-- **Hardware Accelerated** - Leverage your GPU for lightning-fast encoding
-- **AI-Powered** - Generate accurate subtitles with OpenAI Whisper
-- **Smart & Automated** - Rename files with metadata from 10+ providers
+- **All-in-One Solution** - No need to juggle multiple tools (video converter, subtitle generator, file renamer)
+- **Hardware Accelerated** - Leverage your GPU for lightning-fast encoding (NVENC, AMF, Quick Sync)
+- **AI-Powered** - Generate accurate subtitles with OpenAI Whisper (90+ languages)
+- **Smart & Automated** - Rename files with metadata from 10+ providers (TMDB, TVDB, AniDB)
 - **Beautiful Interface** - Modern, dark-themed desktop application
-- **Batch Processing** - Process entire libraries efficiently
+- **Batch Processing** - Process entire libraries efficiently (batch video encoding)
 - **Cross-Platform** - Windows, macOS, and Linux support
 
 ## Key Features
@@ -52,9 +52,10 @@ Convert videos with support for multiple hardware acceleration options (NVENC, A
 - [Encoder Mode](Encoder-Mode) - Video encoding guide
 - [Subtitle Mode](Subtitle-Mode) - Subtitle generation and download
 - [Metadata Mode](Metadata-Mode) - Smart file renaming
-- [CLI Interface](CLI-Interface) - Command-line usage
-- [Web UI](Web-UI) - Web interface guide
+- [CLI Interface](CLI-Interface) - Command-line usage ⚠️ Not up to date
+- [Web UI](Web-UI) - Web interface guide ⚠️ Not up to date
 - [Settings & Configuration](Settings-&-Configuration) - API keys and settings
+- [Roadmap](Roadmap) - Future features and development
 - [Support](Support) - Troubleshooting and FAQ
 - [Developer Guide](Developer-Guide) - For contributors
 - [Building from Source](Building-from-Source) - Compile from source
