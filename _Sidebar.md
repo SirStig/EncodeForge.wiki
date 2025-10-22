@@ -1,24 +1,46 @@
-## Getting Started
+### 🏠 Getting Started
+
 [[Home]]
+
 [[Getting Started]]
 
-## User Guides
+---
+
+### 📚 User Guides
+
 [[Encoder Mode]]
+
 [[Subtitle Mode]]
+
 [[Metadata Mode]]
 
-## Additional Interfaces
+---
+
+### 🔧 Additional Interfaces
+
 [[CLI Interface]] ⚠️
+
 [[Web UI]] ⚠️
 
-## Configuration
+---
+
+### ⚙️ Configuration
+
 [[Settings & Configuration]]
 
-## Project Info
+---
+
+### 📋 Project Info
+
 [[Roadmap]]
+
 [[Support]]
 
-## For Developers
+---
+
+### 👨‍💻 For Developers
+
 [[Developer Guide]]
+
 [[Building from Source]]
 
