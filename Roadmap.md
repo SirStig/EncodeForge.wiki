@@ -57,8 +57,6 @@ This page outlines upcoming features and improvements planned for EncodeForge.
 - Improved accessibility
 - Dark/light theme toggle
 - Customizable layouts
-- Keyboard shortcuts expansion
-- Multi-monitor support
 
 ### 🔧 Medium Priority
 
@@ -161,7 +159,7 @@ This page outlines upcoming features and improvements planned for EncodeForge.
 - Plugin system architecture
 - UI/UX improvements
 - Audio normalization
-- Performance optimizations
+- Performance optimizations (Finished)
 
 ### Version 0.5.x
 - Jellyfin integration
@@ -169,39 +167,14 @@ This page outlines upcoming features and improvements planned for EncodeForge.
 - Full metadata grabber
 - Preview window
 
-### Version 0.6.x
-- Audio sync improvements
-- Advanced encoding features
-- Additional metadata providers
-- Subtitle enhancements
-
 ### Version 1.0.0 (Stable Release)
 - Complete feature set
 - Stable API
-- Comprehensive documentation
 - Performance optimizations
-- Security improvements
 - CLI and Web UI updates
-
-### Post-1.0
-- Plugin marketplace
-- Cloud processing support
-- API for third-party tools
-- Mobile companion app
-- Web-based processing
-- Machine learning enhancements
 
 ## Community Suggestions
 
-### Popular Requests
-- **Batch subtitle timing adjustment** - Adjust timing for entire seasons
-- **Smart episode matching** - Better filename parsing for TV shows
-- **Encoding queue persistence** - Save and resume queues
-- **Custom FFmpeg profiles** - Advanced user customization
-- **Real-time encoding stats** - More detailed progress information
-- **Cloud storage integration** - Google Drive, Dropbox support
-- **DVD/Blu-ray support** - Disc ripping and encoding
-- **Live stream encoding** - Encode live streams
 
 ### You Can Help!
 
@@ -215,21 +188,6 @@ This page outlines upcoming features and improvements planned for EncodeForge.
 - Submit pull requests
 - Help with documentation
 - Test beta features
-
-## Development Focus
-
-### Current Sprint (v0.3.x)
-- ✅ Desktop GUI stability
-- ✅ Hardware acceleration support
-- ✅ Subtitle generation (Whisper)
-- ✅ Metadata renaming
-- 🔄 Bug fixes and improvements
-
-### Next Sprint (v0.4.x)
-- 🔄 Plugin system architecture
-- 🔄 UI/UX improvements
-- 🔄 Audio normalization
-- 🔄 Performance optimizations
 
 ## Technical Debt
 
@@ -256,13 +214,6 @@ Help prioritize features! Vote on:
 - Comment on existing issues
 
 ## Getting Involved
-
-**Contributors Wanted:**
-- Developers (Java, Python)
-- UI/UX designers
-- Technical writers
-- Testers
-- Translators
 
 **See:**
 - [Developer Guide](Developer-Guide)
