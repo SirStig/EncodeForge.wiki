@@ -156,9 +156,9 @@ This page outlines upcoming features and improvements planned for EncodeForge.
 ## Version Roadmap
 
 ### Version 0.4.x (Next)
-- Plugin system architecture
-- UI/UX improvements
-- Audio normalization
+- Plugin system architecture (WIP)
+- UI/UX improvements (Finished)
+- Audio normalization (Finished)
 - Performance optimizations (Finished)
 
 ### Version 0.5.x
